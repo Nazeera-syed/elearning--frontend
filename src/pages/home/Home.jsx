@@ -84,9 +84,7 @@ const Home = () => {
           )}
         </div>
 
-        <button onClick={() => navigate("/courses")} className="common-btn view-all-btn">
-          View All Courses
-        </button>
+        
       </section>
     </div>
   );
