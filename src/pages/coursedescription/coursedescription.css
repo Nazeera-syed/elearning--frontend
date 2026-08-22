@@ -1,0 +1,164 @@
+.course-description {
+  position: relative;
+  padding: 50px 20px;
+  background-color: #fff;
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Wrapper: left (content) + right (price) */
+.course-description .course-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding-right: 360px; /* space for sticky card */
+  box-sizing: border-box;
+  max-width: 100%;   /* keeps everything inside */
+  overflow: hidden;  /* prevents childtent overflow */
+}
+
+/* Left side */
+.course-description .course-header {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  flex: 2  ;   /* take remaining space */
+  min-width: 0;       /* FIX overflow issue */
+  max-width: 100%;    /* bound within wrapper */
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.course-description .course-header .course-image {
+  flex-shrink: 0;
+  width: 140px;
+  max-width: 100%;   /* 👈 never exceed parent width */
+  height: auto;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  box-sizing: border-box;
+}
+.course-description .course-header .course-info {
+  flex: 1 1 0;
+  min-width: 0;        /* allow shrinking */
+  max-width: 100%;     /* don’t push outside */
+  overflow-wrap: break-word;
+  word-break: break-word;
+  box-sizing: border-box;
+}
+
+.course-description .course-header .course-info h2 {
+  font-size: 24px;
+  color: #333;
+}
+
+.course-description .course-header .course-info p {
+  font-size: 15px;
+  color: #666;
+  margin: 5px 0;
+}
+
+/* Right side (price box) */
+.course-description .course-price .course-price-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  background-color: #f5f5f5;
+ text-align: center;
+
+  object-fit: contain; /* Use 'cover' if you prefer cropping */
+  border-radius: 10px;
+  display: block;
+  box-sizing: border-box;
+}
+
+
+/* About text */
+.course-description .courseabt {
+  margin-top: 30px;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #333;
+  text-align: justify;
+}
+
+/* ============ RESPONSIVE ============ */
+
+/* Laptops */
+@media (min-width: 1025px) {
+  .course-description .course-price {
+    position: absolute;
+    top: 30px;
+    right: 20px;
+    width: 350px;
+  }
+
+  .course-description .course-wrapper {
+    padding-right: 400px; /* space for price */
+    flex-wrap: nowrap;    /* keep row layout */
+  }
+}
+@media (min-width: 1440px) {
+  .course-description .course-header .course-image {
+    width: 220px;
+    max-height: 250px;
+  }
+}
+/* Tablets */
+@media (max-width: 1024px) {
+  .course-description .course-wrapper {
+    flex-direction: column;
+    align-items: center;
+    padding-right: 0;
+  }
+
+  .course-description .course-header {
+    flex-direction: column;
+    text-align: center;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .course-description .course-price {
+    width: 100%;
+    max-width: 400px;
+    position: static;
+    margin-top: 20px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+  .course-description {
+    padding: 30px 15px;
+  }
+
+  .course-description .course-header .course-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .course-description .course-header .course-info h2 {
+    font-size: 20px;
+  }
+
+  .course-description .course-header .course-info p {
+    font-size: 14px;
+  }
+
+  .course-description .course-price {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .course-description .courseabt {
+    font-size: 16px;
+  }
+}

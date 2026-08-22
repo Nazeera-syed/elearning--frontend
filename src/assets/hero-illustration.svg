@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" role="img" aria-label="Student learning online with a laptop">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3e8fb"/>
+      <stop offset="100%" stop-color="#eaddf7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- backdrop blob -->
+  <circle cx="280" cy="240" r="220" fill="url(#bgGrad)"/>
+
+  <!-- floating book -->
+  <g transform="translate(70,90)">
+    <rect x="0" y="0" width="70" height="50" rx="6" fill="#8a4baf"/>
+    <rect x="6" y="8" width="58" height="4" rx="2" fill="#ffffff" opacity="0.7"/>
+    <rect x="6" y="18" width="58" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+    <rect x="6" y="28" width="40" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+  </g>
+
+  <!-- floating badge / certificate -->
+  <g transform="translate(410,120)">
+    <circle cx="30" cy="30" r="30" fill="#ffffff" stroke="#8a4baf" stroke-width="4"/>
+    <path d="M18 30 l8 8 l16 -18" fill="none" stroke="#8a4baf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- desk -->
+  <rect x="120" y="360" width="320" height="18" rx="6" fill="#5f357e"/>
+  <rect x="150" y="378" width="16" height="50" fill="#5f357e"/>
+  <rect x="394" y="378" width="16" height="50" fill="#5f357e"/>
+
+  <!-- chair -->
+  <rect x="230" y="330" width="14" height="60" rx="6" fill="#c9a6e3"/>
+
+  <!-- laptop -->
+  <g transform="translate(195,300)">
+    <rect x="0" y="28" width="140" height="10" rx="3" fill="#5f357e"/>
+    <path d="M10 28 L18 -34 Q19 -40 26 -40 L114 -40 Q121 -40 122 -34 L130 28 Z" fill="#ffffff" stroke="#8a4baf" stroke-width="4"/>
+    <rect x="30" y="-32" width="80" height="52" rx="3" fill="#8a4baf"/>
+    <rect x="38" y="-24" width="64" height="6" rx="2" fill="#ffffff" opacity="0.8"/>
+    <rect x="38" y="-12" width="44" height="6" rx="2" fill="#ffffff" opacity="0.6"/>
+    <rect x="38" y="0" width="54" height="6" rx="2" fill="#ffffff" opacity="0.6"/>
+  </g>
+
+  <!-- student body -->
+  <g transform="translate(210,150)">
+    <!-- head -->
+    <circle cx="60" cy="30" r="34" fill="#f2c29b"/>
+    <!-- hair -->
+    <path d="M26 22 Q30 -10 60 -8 Q92 -10 94 22 Q94 4 60 4 Q26 4 26 22 Z" fill="#4a2c17"/>
+    <!-- headphones -->
+    <path d="M22 24 Q22 -18 60 -18 Q98 -18 98 24" fill="none" stroke="#8a4baf" stroke-width="7" stroke-linecap="round"/>
+    <rect x="14" y="16" width="14" height="26" rx="6" fill="#8a4baf"/>
+    <rect x="92" y="16" width="14" height="26" rx="6" fill="#8a4baf"/>
+    <!-- smile -->
+    <path d="M46 44 Q60 54 74 44" fill="none" stroke="#7a4a2e" stroke-width="3" stroke-linecap="round"/>
+    <!-- body -->
+    <path d="M20 170 Q18 90 60 82 Q102 90 100 170 Z" fill="#8a4baf"/>
+    <path d="M20 170 Q18 90 60 82 Q102 90 100 170 Z" fill="#ffffff" opacity="0.08"/>
+    <!-- arms towards laptop -->
+    <path d="M28 120 Q0 150 20 178" fill="none" stroke="#8a4baf" stroke-width="16" stroke-linecap="round"/>
+    <path d="M92 120 Q120 150 100 178" fill="none" stroke="#8a4baf" stroke-width="16" stroke-linecap="round"/>
+  </g>
+</svg>
